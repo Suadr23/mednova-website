@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services</title>
+    <link rel="icon" type="image/jpeg" href="pic2.jpeg">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* Strictly prevent horizontal scrolling */
+        html, body {
+            max-width: 100%;
+            overflow-x: hidden;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Adding space between sections */
+        section {
+            padding-top: 80px !important;
+            padding-bottom: 80px !important;
+        }
+
+        header { 
+            padding: 15px 0; 
+            position: relative;
+            z-index: 1000;
+        }
+
+        .header-container { 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            background: #fff;
+            padding: 10px 35px;
+            border-radius: 60px 20px 60px 20px; 
+            box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+            border: 1px solid #f0f0f0;
+            box-sizing: border-box; 
+        }
+
+        .logo-img { height: 55px; }
+        
+        nav ul { list-style: none; display: flex; gap: 25px; margin: 0; padding: 0; }
+        nav ul li a { 
+            text-decoration: none; 
+            color: #1a2b3c; 
+            font-weight: 500;
+            transition: 0.3s;
+            padding: 5px 10px;
+        }
+        
+        nav ul li a:hover {
+            color: #79a37d;
+        }
+
+        .hamburger-btn {
+            display: none;
+            font-size: 24px;
+            cursor: pointer;
+            color: #1a2b3c;
+        }
+
+        @media (max-width: 768px) {
+            section {
+                padding-top: 50px !important;
+                padding-bottom: 50px !important;
+            }
+
+            .hamburger-btn { display: block; }
+            
+            .header-container { border-radius: 20px; padding: 10px 20px; position: relative; }
+
+            nav {
+                display: none; 
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: white;
+                margin-top: 10px;
+                padding: 20px;
+                border-radius: 15px;
+                box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+                z-index: 999;
+            }
+
+            nav.nav-active {
+                display: block;
+            }
+
+            nav ul { 
+                flex-direction: column; 
+                gap: 15px; 
+                text-align: center; 
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container top-bar-flex">
+                     <a href="services.html" style="font-family: 'Tajawal'; font-weight: bold; margin-right: 15px; color: white;">العربية</a>
+            <div class="social-links">
+                <a href="https://x.com/mednova_om?s=21" target="_blank"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://www.instagram.com/mednova.om" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/company/mednova-om" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="container">
+            <div class="header-container">
+                <a href="index.html" class="logo">
+                    <img src="pic2.jpeg" alt="MedNova Logo" class="logo-img">
+                </a>
+                
+                <div class="hamburger-btn" id="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+
+                <nav id="nav-menu">
+                    <ul>
+        <li><a href="EnIndex.html">Home</a></li>
+        <li><a href="Enabout.html">About Us</a></li>
+        <li><a href="EnTech.html">Technologies</a></li>
+        <li><a href="EnPlatform.html">Platform</a></li>
+        <li><a href="EnServices.html">Services</a></li>
+        <li><a href="EnContact.html">Contact Us</a></li>
+    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="services-hero-section">
+        <div class="container hero-grid-custom">
+            <div class="hero-image-wrapper">
+                <img src="S1.jpeg" alt="MedNova Services" class="services-main-img">
+            </div>
+            <div class="hero-text-wrapper">
+                <h1 class="services-title">Our <span>Professional</span> Services</h1>
+                <p class="services-description">
+                    We know that the recovery journey requires careful and continuous care. At MedNova, we don't just provide devices; we build an integrated system that supports the patient every step of the way.
+                </p>
+                <div class="features-checklist">
+                    <div class="check-item"><i class="fas fa-check-circle"></i> <span>Smart Home Rehabilitation</span></div>
+                    <div class="check-item"><i class="fas fa-check-circle"></i> <span>Live and Accurate Monitoring</span></div>
+                    <div class="check-item"><i class="fas fa-check-circle"></i> <span>Personalized Care for Each Case</span></div>
+                    <div class="check-item"><i class="fas fa-check-circle"></i> <span>Direct Connection with Specialists</span></div>
+                    <div class="check-item"><i class="fas fa-check-circle"></i> <span>Instant Performance Reports</span></div>
+                    <div class="check-item"><i class="fas fa-check-circle"></i> <span>Saving Travel Hassle</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="recovery-steps" style="background-color: #f9f9f9;">
+        <div class="container">
+            <div class="section-title">
+                <h2 style="text-align: center; margin-bottom: 40px;">The Recovery Journey with MedNova</h2>
+            </div>
+            <div class="steps-grid-modern">
+                <div class="step-card-modern">
+                    <div class="step-num">01</div>
+                    <h4>Digital Assessment</h4>
+                    <p>Analyzing the condition and setting therapeutic goals using our smart tools.</p>
+                </div>
+                <div class="step-card-modern">
+                    <div class="step-num">02</div>
+                    <h4>Technology Provision</h4>
+                    <p>Setting up devices and the platform to begin the customized rehabilitation program.</p>
+                </div>
+                <div class="step-card-modern">
+                    <div class="step-num">03</div>
+                    <h4>Monitoring & Improvement</h4>
+                    <p>Continuous monitoring of performance and plan adjustment to achieve the best results.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-column">
+                <p>We work to bridge the gap between technology and healthcare to support the recovery journey and improve the quality of life for individuals.</p>
+                <div class="footer-social">
+                    <a href="https://x.com/mednova_om?s=21" target="_blank" title="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                    <a href="https://www.instagram.com/mednova.om" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/company/mednova-om" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="platform.html">Digital Platform</a></li>
+                    <li><a href="services.html">Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <ul class="contact-details">
+                    <li><i class="fas fa-phone"></i> +968 92349692</li>
+                    <li><i class="fas fa-envelope"></i> info@mednovacare.com</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Muscat, Sultanate of Oman</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>All Rights Reserved &copy; 2026 MedNova</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('nav-active');
+        });
+
+        document.querySelectorAll('nav ul li a').forEach(n => n.addEventListener('click', () => {
+            navMenu.classList.remove('nav-active');
+        }));
+    </script>
+</body>
+</html>

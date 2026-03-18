@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Platform</title>
+    <link rel="icon" type="image/jpeg" href="pic2.jpeg">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* General font settings */
+        body {
+            font-family: 'Tajawal', sans-serif;
+            font-size: 18px; 
+            line-height: 1.8;
+        }
+
+        /* Padding between sections */
+        .section-padding {
+            padding-top: 100px !important;
+            padding-bottom: 100px !important;
+        }
+
+        /* Header section formatting */
+        .page-header {
+            padding: 100px 0;
+        }
+        .page-header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        .sub-title-small {
+            font-size: 1rem;
+            text-transform: uppercase;
+        }
+
+        /* Icon formatting - changed margin for LTR */
+        .platform-text-side i, .modern-tech-cards i, .target-clean-item i {
+            color: #79a37d;
+            margin-right: 10px;
+            font-size: 1.5rem; 
+            vertical-align: middle;
+        }
+
+        /* Tech card formatting */
+        .tech-card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+        .tech-icon i {
+            font-size: 3rem !important;
+            color: #79a37d;
+        }
+
+        /* Prevent horizontal scroll */
+        html, body { max-width: 100%; overflow-x: hidden; margin: 0; padding: 0; }
+        :root { --primary-color: #79a37d; --secondary-color: #1a2b3c; }
+
+        .top-bar { background: var(--secondary-color); color: white; padding: 10px 0; font-size: 14px; }
+        .top-bar-flex { display: flex; justify-content: space-between; align-items: center; }
+        
+        header { padding: 15px 0; position: relative; z-index: 1000; }
+        .header-container { display: flex; justify-content: space-between; align-items: center; background: #ffffff; padding: 10px 30px; border-radius: 60px 20px 60px 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); border: 1px solid #f0f0f0; box-sizing: border-box; }
+        .logo-img { height: 55px; }
+        nav ul { list-style: none; display: flex; gap: 25px; margin: 0; padding: 0; }
+        nav ul li a { text-decoration: none; color: var(--secondary-color); font-weight: 500; transition: 0.3s; padding: 5px 10px; font-size: 16px; }
+        nav ul li a:hover { color: var(--primary-color); }
+        .hamburger-menu { display: none; cursor: pointer; font-size: 24px; color: var(--secondary-color); }
+
+        /* Style for the Arabic Button */
+        .lang-btn {
+            background: #79a37d;
+            color: white !important;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            text-decoration: none;
+            font-size: 13px;
+            margin-left: 15px;
+        }
+
+        @media (max-width: 992px) {
+            .hamburger-menu { display: block; order: 2; }
+            .logo { order: 1; }
+            nav { display: none; width: 100%; position: absolute; top: 100%; left: 0; background: #ffffff; box-shadow: 0 10px 20px rgba(0,0,0,0.1); border-radius: 0 0 20px 20px; padding: 20px 0; z-index: 999; }
+            nav.active { display: block; }
+            nav ul { flex-direction: column; align-items: center; }
+            nav ul li a { display: block; padding: 15px 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container top-bar-flex">
+          <a href="Platform.html" style="font-family: 'Tajawal'; font-weight: bold; margin-right: 15px; color: white;">العربية</a>
+  
+            <div class="social-links" style="display: flex; align-items: center;">
+                <a href="https://x.com/mednova_om?s=21" target="_blank" style="margin-left: 15px;"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://www.instagram.com/mednova.om" target="_blank" style="color: white; margin-left: 15px;"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/company/mednova-om" target="_blank" style="color: white; margin-left: 15px;"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <img src="pic2.jpeg" alt="MedNova Logo" class="logo-img">
+            </a>
+            <div class="hamburger-menu" id="hamburger"><i class="fas fa-bars"></i></div>
+            <nav id="nav-links">
+                <ul>
+        <li><a href="EnIndex.html">Home</a></li>
+        <li><a href="Enabout.html">About Us</a></li>
+        <li><a href="EnTech.html">Technologies</a></li>
+        <li><a href="EnPlatform.html">Platform</a></li>
+        <li><a href="EnServices.html">Services</a></li>
+        <li><a href="EnContact.html">Contact Us</a></li>
+    </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container" style="text-align: center;">
+            <span class="sub-title-small">Future Technology</span>
+            <h1>Digital Platform</h1>
+        </div>
+    </section>
+
+   <section class="platform-modern-intro section-padding">
+        <div class="container platform-grid-layout">
+            <div class="platform-text-side">
+                <span class="sub-title-small" style="color: #79a37d; font-weight: bold;">Smart Rehabilitation Technology</span>
+                <h2 style="font-size: 2.5rem; margin: 20px 0;">The Future of Rehabilitation in Your Hands</h2>
+                <p>
+                    MedNova is an innovative Omani digital platform that utilizes Artificial Intelligence combined with a smart medical glove to help patients perform therapeutic exercises and track their progress with ultimate precision.
+                </p>
+                <ul class="modern-check-list" style="list-style: none; padding: 0;">
+                    <li style="margin-bottom: 15px;"><i class="fas fa-desktop"></i> Easy interface for patients and specialists</li>
+                    <li style="margin-bottom: 15px;"><i class="fas fa-lock"></i> Data security with international standards</li>
+                    <li style="margin-bottom: 15px;"><i class="fas fa-file-medical-alt"></i> Accurate real-time reports</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-platform-works section-padding" style="background: #f8fcf9;">
+        <div class="container">
+            <div class="modern-section-title" style="text-align: center; margin-bottom: 50px;">
+                <h2 style="font-size: 2.2rem;">How the Platform Works?</h2>
+                <div style="width: 80px; height: 3px; background: #79a37d; margin: 20px auto;"></div>
+            </div>
+            <div class="modern-tech-cards" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="fas fa-satellite-dish"></i></div>
+                    <h3>Data Collection</h3>
+                    <p>Managing patient data through a dashboard and using the smart glove to record exercises automatically.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="fas fa-brain"></i></div>
+                    <h3>AI Analysis</h3>
+                    <p>Precise analysis of movement data to help specialists improve the treatment plan immediately.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="fas fa-poll-h"></i></div>
+                    <h3>Interactive Reports</h3>
+                    <p>Periodic reports enabling doctors to adjust the therapeutic program based on real numbers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="target-section section-padding">
+        <div class="container">
+            <div class="modern-section-title" style="text-align: center; margin-bottom: 50px;">
+                <h2 style="font-size: 2.2rem;">Who Benefits from the Platform?</h2>
+                <div style="width: 80px; height: 3px; background: #79a37d; margin: 20px auto;"></div>
+            </div>
+            <div class="target-clean-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px;">
+                <div class="target-clean-item" style="text-align: center; padding: 20px;">
+                    <h4><i class="fas fa-user-injured"></i> Patients</h4>
+                    <p>Cases of bone injuries, post-surgery rehabilitation, and neurological rehabilitation.</p>
+                </div>
+                <div class="target-clean-item" style="text-align: center; padding: 20px;">
+                    <h4><i class="fas fa-user-md"></i> Specialists</h4>
+                    <p>Doctors and rehabilitation specialists who need accurate monitoring tools.</p>
+                </div>
+                <div class="target-clean-item" style="text-align: center; padding: 20px;">
+                    <h4><i class="fas fa-hospital-alt"></i> Rehab Centers</h4>
+                    <p>Institutions seeking to increase medical service efficiency through digital transformation.</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 60px;">
+                <a href="https://mednovacare.com/" style="background: #79a37d; color: white; padding: 15px 35px; border-radius: 50px; text-decoration: none; font-weight: 700; display: inline-block;">
+                    <i class="fas fa-desktop"></i> Access Digital Platform
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-column">
+                <p>We work to bridge the gap between technology and healthcare to support the recovery journey and improve quality of life for individuals.</p>
+                <div class="footer-social">
+                    <a href="https://x.com/mednova_om?s=21" target="_blank" title="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                    <a href="https://www.instagram.com/mednova.om" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/company/mednova-om" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="platform.html">Digital Platform</a></li>
+                    <li><a href="services.html">Services</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <ul class="contact-details">
+                    <li><i class="fas fa-phone"></i> +968 92349692</li>
+                    <li><i class="fas fa-envelope"></i> info@mednovacare.com</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Muscat, Sultanate of Oman</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>All Rights Reserved &copy; 2026 MedNova</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('nav-links');
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            const icon = hamburger.querySelector('i');
+            if (navLinks.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المنصة الرقمية</title>
+    <link rel="icon" type="image/jpeg" href="pic2.jpeg">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* إعدادات الخط العامة لبقية الصفحة */
+        body {
+            font-family: 'Tajawal', sans-serif;
+            font-size: 18px; 
+            line-height: 1.8;
+        }
+
+        /* إضافة بادنج (مسافات) بين السكاشن */
+        .section-padding {
+            padding-top: 100px !important;
+            padding-bottom: 100px !important;
+        }
+
+        /* تنسيق قسم العنوان (الخط القديم كما طلبتِ) */
+        .page-header {
+            padding: 100px 0;
+        }
+        .page-header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        .sub-title-small {
+            font-size: 1rem;
+            text-transform: uppercase;
+        }
+
+        /* تنسيق الأيقونات في المحتوى لتكون خضراء وكبيرة */
+        .platform-text-side i, .modern-tech-cards i, .target-clean-item i {
+            color: #79a37d;
+            margin-left: 10px;
+            font-size: 1.5rem; 
+            vertical-align: middle;
+        }
+
+        /* تنسيق كروت التقنية */
+        .tech-card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+        .tech-icon i {
+            font-size: 3rem !important;
+            color: #79a37d;
+        }
+
+        /* منع التحرك يميناً ويساراً */
+        html, body { max-width: 100%; overflow-x: hidden; margin: 0; padding: 0; }
+        :root { --primary-color: #79a37d; --secondary-color: #1a2b3c; }
+
+        .top-bar { background: var(--secondary-color); color: white; padding: 10px 0; font-size: 14px; }
+        .top-bar-flex { display: flex; justify-content: space-between; align-items: center; }
+        
+        header { padding: 15px 0; position: relative; z-index: 1000; }
+        .header-container { display: flex; justify-content: space-between; align-items: center; background: #ffffff; padding: 10px 30px; border-radius: 60px 20px 60px 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); border: 1px solid #f0f0f0; box-sizing: border-box; }
+        .logo-img { height: 55px; }
+        nav ul { list-style: none; display: flex; gap: 25px; margin: 0; padding: 0; }
+        nav ul li a { text-decoration: none; color: var(--secondary-color); font-weight: 500; transition: 0.3s; padding: 5px 10px; font-size: 16px; }
+        nav ul li a:hover { color: var(--primary-color); }
+        .hamburger-menu { display: none; cursor: pointer; font-size: 24px; color: var(--secondary-color); }
+
+        @media (max-width: 992px) {
+            .hamburger-menu { display: block; order: 2; }
+            .logo { order: 1; }
+            nav { display: none; width: 100%; position: absolute; top: 100%; left: 0; background: #ffffff; box-shadow: 0 10px 20px rgba(0,0,0,0.1); border-radius: 0 0 20px 20px; padding: 20px 0; z-index: 999; }
+            nav.active { display: block; }
+            nav ul { flex-direction: column; align-items: center; }
+            nav ul li a { display: block; padding: 15px 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container top-bar-flex">
+         <a href="EnPlatform.html" style="font-family: 'Tajawal'; font-weight: bold; margin-right: 15px; color: white;">English</a>
+            <div class="social-links">
+                <a href="https://x.com/mednova_om?s=21" target="_blank"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://www.instagram.com/mednova.om" target="_blank" style="color: white;"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/company/mednova-om" target="_blank" style="color: white; margin-right: 15px;"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <img src="pic2.jpeg" alt="MedNova Logo" class="logo-img">
+            </a>
+            <div class="hamburger-menu" id="hamburger"><i class="fas fa-bars"></i></div>
+            <nav id="nav-links">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="Tech.html">التقنيات</a></li> 
+                    <li><a href="platform.html" style="color: var(--primary-color); font-weight: bold;">المنصة</a></li>
+                    <li><a href="service.html">الخدمات</a></li>
+                    <li><a href="CntactUs.html">تواصل معنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container" style="text-align: center;">
+            <span class="sub-title-small">تكنولوجيا المستقبل</span>
+            <h1>المنصة الرقمية</h1>
+        </div>
+    </section>
+
+   <section class="platform-modern-intro section-padding">
+        <div class="container platform-grid-layout">
+            <div class="platform-text-side">
+                <span class="sub-title-small" style="color: #79a37d; font-weight: bold;">تقنية التأهيل الذكي</span>
+                <h2 style="font-size: 2.5rem; margin: 20px 0;">مستقبل التأهيل بين يديك</h2>
+                <p>
+                    MedNova هي منصة رقمية عُمانية مبتكرة تستخدم الذكاء الاصطناعي مع قفاز طبي ذكي لمساعدة المرضى على أداء التمارين العلاجية ومتابعة تقدمهم بدقة متناهية.
+                </p>
+                <ul class="modern-check-list" style="list-style: none; padding: 0;">
+                    <li style="margin-bottom: 15px;"><i class="fas fa-desktop"></i> واجهة سهلة للمرضى والمختصين</li>
+                    <li style="margin-bottom: 15px;"><i class="fas fa-lock"></i> أمن بيانات بمعايير عالمية</li>
+                    <li style="margin-bottom: 15px;"><i class="fas fa-file-medical-alt"></i> تقارير فورية دقيقة</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-platform-works section-padding" style="background: #f8fcf9;">
+        <div class="container">
+            <div class="modern-section-title" style="text-align: center; margin-bottom: 50px;">
+                <h2 style="font-size: 2.2rem;">على ماذا تعمل المنصة؟</h2>
+                <div style="width: 80px; height: 3px; background: #79a37d; margin: 20px auto;"></div>
+            </div>
+            <div class="modern-tech-cards" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="fas fa-satellite-dish"></i></div>
+                    <h3>جمع البيانات</h3>
+                    <p>إدارة بيانات المرضى عبر لوحة تحكم، واستخدام القفاز الذكي لتسجيل التمارين تلقائياً.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="fas fa-brain"></i></div>
+                    <h3>تحليل الذكاء الاصطناعي</h3>
+                    <p>تحليل دقيق لبيانات الحركة لمساعدة المختصين على تحسين خطة العلاج فوراً.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="fas fa-poll-h"></i></div>
+                    <h3>التقارير التفاعلية</h3>
+                    <p>تقارير دورية تُمكّن الطبيب من تعديل البرنامج العلاجي بناءً على أرقام حقيقية.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="target-section section-padding">
+        <div class="container">
+            <div class="modern-section-title" style="text-align: center; margin-bottom: 50px;">
+                <h2 style="font-size: 2.2rem;">من يستفيد من المنصة؟</h2>
+                <div style="width: 80px; height: 3px; background: #79a37d; margin: 20px auto;"></div>
+            </div>
+            <div class="target-clean-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px;">
+                <div class="target-clean-item" style="text-align: center; padding: 20px;">
+                    <h4><i class="fas fa-user-injured"></i> المرضى</h4>
+                    <p>حالات إصابات العظام، التأهيل بعد العمليات، والتأهيل العصبي.</p>
+                </div>
+                <div class="target-clean-item" style="text-align: center; padding: 20px;">
+                    <h4><i class="fas fa-user-md"></i> المختصون</h4>
+                    <p>أطباء وأخصائيي التأهيل الذين يحتاجون لأدوات متابعة دقيقة.</p>
+                </div>
+                <div class="target-clean-item" style="text-align: center; padding: 20px;">
+                    <h4><i class="fas fa-hospital-alt"></i> مراكز التأهيل</h4>
+                    <p>المؤسسات التي تسعى لرفع كفاءة خدماتها الطبية عبر التحول الرقمي.</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 60px;">
+                <a href="https://mednovacare.com/" style="background: #79a37d; color: white; padding: 15px 35px; border-radius: 50px; text-decoration: none; font-weight: 700; display: inline-block;">
+                    <i class="fas fa-desktop"></i> دخول المنصة الرقمية
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-column">
+                <p>نعمل على سد الفجوة بين التقنية والرعاية الصحية لدعم رحلة التعافي وتحسين جودة الحياة للأفراد.</p>
+                <div class="footer-social">
+                    <a href="https://x.com/mednova_om?s=21" target="_blank" title="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                    <a href="https://www.instagram.com/mednova.om" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/company/mednova-om" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="platform.html">المنصة الرقمية</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>تواصل معنا</h3>
+                <ul class="contact-details">
+                    <li><i class="fas fa-phone"></i> 92349692 +968 </li>
+                    <li><i class="fas fa-envelope"></i> info@mednovacare.com</li>
+                    <li><i class="fas fa-map-marker-alt"></i> سلطنة عمان، مسقط</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>جميع الحقوق محفوظة &copy; 2026 مدنوفا (MedNova)</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('nav-links');
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            const icon = hamburger.querySelector('i');
+            if (navLinks.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+    </script>
+</body>
+</html>
